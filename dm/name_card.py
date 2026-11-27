@@ -1,0 +1,11 @@
+title="个人名片"
+name="张三"
+age=21
+major="计算机科学与技术"
+target="数据分析实习生"
+print(f"=========={title}==========")
+print(f"姓名：{name}")
+print(f"年龄：{age}")
+print(f"专业：{major}")
+print(f"目标岗位：{target}")
+print("="*20)
